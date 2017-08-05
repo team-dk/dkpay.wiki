@@ -8,6 +8,9 @@
 6. 벌금 입력 기능
 7. 정산 기능
 
+### Option
+- 스케쥴 조직 기능
+
 # Using scenario for team members
 
 1. KAKAO talk 링크 공유
@@ -16,3 +19,6 @@
 4. 스터디 그룹 메인 페이지 입장
 5. 설정된 deposit있을 경우 deposit 넣기 페이지 로딩
 6. 이미 deposit 넣어두었으면 statistics 페이지 로딩
+
+### Option
+- 스케쥴 확인 기능 / 자동 알람, 벌금 시스템
